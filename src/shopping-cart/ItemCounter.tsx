@@ -1,4 +1,4 @@
-import { useState, type CSSProperties, type MouseEventHandler } from "react"
+import { useState } from "react"
 
 import './ItemCounter.css'
 
