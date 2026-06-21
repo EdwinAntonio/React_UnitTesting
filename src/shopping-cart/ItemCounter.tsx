@@ -15,24 +15,24 @@ export const ItemCounter = ( props : Props) =>{
     const [count, setCount] = useState(props.quantity)
 
 
-    const handleClick = () => {
+    /* const handleClick = () => {
         console.log(event)
         console.log(`${props.name}`)
-    }
+    } */
 
     const handleAdd = () => {
         if(count===10) { console.log("Maximo alcanzado") 
                         return}
         setCount(count + 1)
-    }
+    };
 
     const handleSubstract = () => {
         if(count===0) return
         setCount(count-1)
-    }
+    };
 
 
-    return <div className="item-row">
+    return <div data-testid="item-row">
         <span className="pamWidth" style={{color : count === 0 ? 'red': 'black'}}>{props.name}</span>
         <button onClick={handleAdd}>+1</button>
         {/* <button 

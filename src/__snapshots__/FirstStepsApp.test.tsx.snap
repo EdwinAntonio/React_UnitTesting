@@ -1,0 +1,59 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`FirstStepsApp > should match snapshot 1`] = `
+<div>
+   /* ---- Esto es un fragmento donde podemos elegir encerrar componentes dentro de 1 solo */
+  <h1>
+     Hola Mundo 
+  </h1>
+  <p>
+    Esto es un parrafo
+  </p>
+  <button>
+    Click me
+  </button>
+  <div>
+    <h2>
+      Este es otro div
+    </h2>
+    <div>
+      <h1>
+         Hola 
+        Edwin
+        ! 
+      </h1>
+      <p>
+         Lista de juegos favoritos de 
+        Edwin
+        : 
+        GoW 2, BF 6, Smash
+      </p>
+      <p>
+         Esta activa la variable? 
+        SI
+         
+      </p>
+      <p
+        style="background-color: rgb(250, 250, 250); border-radius: 10px; padding: 10px; margin-top: 10px; width: 450px;"
+      >
+         direccion de la persona : 
+        {"zipCode":"63175","country":"Mexico"}
+      </p>
+    </div>
+  </div>
+  <div>
+    <h1>
+      Carrito de Compras del usuario
+    </h1>
+    <div
+      data-testid="item-row"
+    />
+    <div
+      data-testid="item-row"
+    />
+    <div
+      data-testid="item-row"
+    />
+  </div>
+</div>
+`;

@@ -100,6 +100,26 @@ describe('ItemCounter', () =>{
         expect(itemText.style.color).toBe('red')
     })
 
+    test('should not decrease count when quantity is 0 if -1 button is pressed', () =>{
+        render(<ItemCounter name="Test Item" quantity={0}/>)
+
+        const buttons = screen.getAllByRole('button')
+
+        fireEvent.click(buttons[1])
+
+        expect(screen.getByText('0'))
+    })
+
+    test('should not increase count when quantity is 10 if +1 button is pressed', () =>{
+        render(<ItemCounter name="Test Item" quantity={10}/>)
+
+        const buttons = screen.getAllByRole('button')
+
+        fireEvent.click(buttons[0])
+
+        expect(screen.getByText('10'))
+    })
+
     test('should change to black when count is greater than 0', () =>{
         const textColor = 'pamWidth'
         render(<ItemCounter name={textColor} quantity={1}/>)
@@ -107,7 +127,7 @@ describe('ItemCounter', () =>{
         const itemText = screen.getByText(textColor)
 
         console.log(itemText.style.color)
-        
+
         expect(itemText.style.color).toBe('black')
     })
 })

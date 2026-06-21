@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest'
-import { add, multiply, substract } from './math.helpers'
+import { add, divide, multiply, substract } from './math.helpers'
 
 describe('add', () => {
     test('should add two positive numbers', () => {
@@ -70,4 +70,17 @@ describe('multiply', () =>{
         // Assert
         expect(result).toBe(a*b)
     })
+})
+
+describe('divide', () =>{
+    test('should divide 2 positive numbers', () =>{
+        // Arrange
+        const a = 2
+        const b = 1
+        // Act
+        const result = divide(a,b)
+        // Assert
+        expect(result).toBe(a/b)
+    })
+
 })
